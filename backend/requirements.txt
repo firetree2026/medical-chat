@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+requests
+pydantic
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+PyJWT

@@ -1,0 +1,3 @@
+Loading RAG vector store...
+RAG vector store ready.
+INFO:     127.0.0.1:50119 - "POST /auth/register HTTP/1.1" 500 Internal Server Error

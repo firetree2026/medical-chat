@@ -1,0 +1,6 @@
+{
+  "default_scene": "general",
+  "temperature": 0.3,
+  "top_p": 0.8,
+  "prompt_prefix": ""
+}
